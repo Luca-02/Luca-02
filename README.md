@@ -10,13 +10,13 @@
 
 ###
 
-<h2 align="left">📈 Some personal analytics</h2>
+<!-- <h2 align="left">📈 Some personal analytics</h2>
 
 ###
 
 <div align="center">
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Luca-02&theme=github-dark&hide_border=true&card_height=150" alt="GitHub Streak" /></a>
-</div>
+</div> -->
 
 ###
 
